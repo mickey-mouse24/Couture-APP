@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gestion des Commandes - Admin</title>
+  <link rel="stylesheet" href="commandes.css">
+  <script defer src="commandes.js"></script>
+</head>
+<body>
+  <!-- Barre de navigation -->
+  <nav class="navbar">
+    <h1>Gestion des Commandes</h1>
+    <a href="index.html">Accueil</a>
+    <a href="blog.html">Blog</a>
+    <a href="catalogue-gestion.html">Catalogue</a>
+    <a href="logout.html">Déconnexion</a>
+  </nav>
+
+  <!-- Section principale -->
+  <main>
+    <section id="orders-section">
+      <h2>Liste des Commandes</h2>
+      <table id="orders-table">
+        <thead>
+          <tr>
+            <th>Client</th>
+            <th>Produit</th>
+            <th>Quantité</th>
+            <th>Prix Total</th>
+            <th>Statut</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Les commandes seront injectées ici par JavaScript -->
+        </tbody>
+      </table>
+    </section>
+  </main>
+</body>
+</html>

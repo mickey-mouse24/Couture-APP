@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard Admin - Couturier</title>
+  <link rel="stylesheet" href="admin.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <aside>
+    <h1>Admin</h1>
+    <nav>
+      <a href="index.html"><i class="fas fa-home"></i> Accueil</a>
+      <a href="blog.html"><i class="fas fa-blog"></i> Blog</a>
+      <a href="catalogue-gestion.html"><i class="fas fa-box-open"></i> Catalogue</a>
+      <a href="commandes.html"><i class="fas fa-shopping-cart"></i> Commandes</a>
+      <a href="devis.html"><i class="fas fa-file-invoice-dollar"></i> Devis</a>
+    </nav>
+  </aside>
+
+  <main>
+    <header>
+      <h1>Bienvenue dans l'Espace Admin</h1>
+    </header>
+
+     <div class="content">
+      <section>
+        <h2>Envoyer une Notification Push</h2>
+        <form id="push-form">
+          <input type="text" id="title" placeholder="Titre de la notification" required>
+          <input type="text" id="message" placeholder="Message" required>
+          <button type="submit">Envoyer Notification</button>
+        </form>
+      </section>
+
+      <section>
+        <h2>Gestion du Catalogue</h2>
+        <button onclick="window.location.href='catalogue-gestion.html'">Gérer le Catalogue</button>
+      </section>
+
+      <section>
+        <h2>Voir les Commandes</h2>
+        <button onclick="window.location.href='commandes.html'">Voir Commandes</button>
+      </section>
+
+      <section>
+        <h2>Voir les Devis</h2>
+        <button onclick="window.location.href='devis.html'">Voir Devis</button>
+      </section>
+
+      <section class="blog-post">
+        <h2>Le Blog du Couturier</h2>
+        <article>
+          <h3>Comment choisir son tissu idéal ?</h3>
+          <p class="date">Publié le 28 avril 2025</p>
+          <p>Le choix du tissu est essentiel pour obtenir un rendu parfait. Voici nos conseils pour bien le choisir selon vos besoins...</p>
+          <a href="article1.html" class="read-more">Lire la suite</a>
+        </article>
+
+        <article>
+          <h3>Les coulisses de notre dernier défilé</h3>
+          <p class="date">Publié le 15 avril 2025</p>
+          <p>Découvrez les secrets de la création de notre dernière collection, de la première esquisse à la présentation finale...</p>
+          <a href="article2.html" class="read-more">Lire la suite</a>
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>
